@@ -9,6 +9,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- `docs-only` value for `ProjectType`.
+
 ### Removed
 
 - Support for Python 3.10. Python 3.11 or later is now required.

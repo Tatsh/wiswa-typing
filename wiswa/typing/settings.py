@@ -11,7 +11,8 @@ The Python package manager to use.
 
 :meta hide-value:
 """
-ProjectType: TypeAlias = Literal['c', 'c++', 'generic', 'lua', 'python', 'typescript', 'xcode']
+ProjectType: TypeAlias = Literal['c', 'c++', 'docs-only', 'generic', 'lua', 'python', 'typescript',
+                                 'xcode']
 """
 The type of project being generated.
 
